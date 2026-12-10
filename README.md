@@ -16,6 +16,14 @@ limitations under the License.
 
 # Triton Model Navigator
 
+> [!IMPORTANT]
+> **Triton Model Navigator is deprecated and will no longer receive new features or bug fixes.**
+>
+> We recommend [NVIDIA AITune](https://github.com/ai-dynamo/aitune) for automated model conversion and
+> deployment to Triton Inference Server.
+> See the [AITune Quick Start](https://docs.nvidia.com/aitune/latest/learn/quick-start/) and
+> [Deploy with Triton](https://docs.nvidia.com/aitune/latest/guides/deployment/triton/) guides.
+
 Welcome to [Triton Model Navigator](https://github.com/triton-inference-server/model_navigator), an inference toolkit designed
 for optimizing and deploying Deep Learning models with a focus on NVIDIA GPUs. The Triton Model Navigator streamlines the
 process of moving models and pipelines implemented in [PyTorch](https://pytorch.org),
